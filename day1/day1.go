@@ -86,9 +86,9 @@ func Day1() {
 
 	maxList := getIds(idsMap, 3, "max")
 	mostCommonMultiplication := calculateResult(maxList)
-	fmt.Println(mostCommonMultiplication)
+	fmt.Printf("Day 1 [First Half]: %d\n", mostCommonMultiplication)
 
 	minList := getIds(idsMap, 3, "min")
 	mostUncommonMultiplication := calculateResult(minList)
-	fmt.Println(mostUncommonMultiplication)
+	fmt.Printf("Day 1 [Second Half]: %d\n", mostUncommonMultiplication)
 }
