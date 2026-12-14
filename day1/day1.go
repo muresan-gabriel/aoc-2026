@@ -77,7 +77,7 @@ func isWorse(occurence int, other int, keepLargest bool) bool {
 	return occurence > other
 }
 
-func Day1() int {
+func Day1() {
 	input, err := os.ReadFile("./day1/day1_input")
 	utils.Check(err)
 	idsList := strings.Split(string(input), "\r\n")
@@ -91,6 +91,4 @@ func Day1() int {
 	minList := getIds(idsMap, 3, "min")
 	mostUncommonMultiplication := calculateResult(minList)
 	fmt.Println(mostUncommonMultiplication)
-
-	return 0
 }
