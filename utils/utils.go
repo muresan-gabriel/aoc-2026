@@ -5,3 +5,13 @@ func Check(e error) {
 		panic(e)
 	}
 }
+
+func GetMapKey(mapToGetKeyFrom map[string]int, valueToGetKeyFor int) (keyToReturn string) {
+	for key, value := range mapToGetKeyFrom {
+		if value == valueToGetKeyFor {
+			keyToReturn = key
+			return
+		}
+	}
+	return
+}

@@ -91,4 +91,6 @@ func Day1() {
 	minList := getIds(idsMap, 3, "min")
 	mostUncommonMultiplication := calculateResult(minList)
 	fmt.Printf("Day 1 [Second Half]: %d\n", mostUncommonMultiplication)
+
+	fmt.Println("---")
 }
